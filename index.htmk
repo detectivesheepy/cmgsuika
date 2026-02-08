@@ -1,0 +1,10 @@
+<div id="unity-container">
+      <canvas id="unity-canvas" width="800" height="600" tabindex="-1" style="cursor: default;"></canvas>
+      <div id="unity-loading-bar" style="display: none;">
+        <div id="unity-logo"></div>
+        <div id="unity-progress-bar-empty">
+          <div id="unity-progress-bar-full" style="width: 100%;"></div>
+        </div>
+      </div>
+      <div id="unity-warning"> </div>
+    </div>
